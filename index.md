@@ -63,3 +63,17 @@ The following is the bibliography for this proposal. Numbers match the in-text c
 52. Keebaugh H et al. Towards a Resilience-Enhanced Risk Register. *International Journal of Disaster Risk Reduction*. 2026;145:106461. <https://doi.org/10.1016/j.ijdrr.2026.106461>
 53. Avin S et al. Classifying Global Catastrophic Risks. *Futures*. 2018;102:20–26. <https://doi.org/10.1016/j.futures.2018.02.001>
 54. Weichselgartner J, Pigeon P. The Role of Knowledge in Disaster Risk Reduction. *International Journal of Disaster Risk Science*. 2015;6(2):107–116. <https://doi.org/10.1007/s13753-015-0052-7>
+
+<style>
+  body { background: #fbfaf8; color: #1f1f1f; font-family: Georgia, "Times New Roman", serif; }
+  .markdown-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; font-family: inherit; font-size: 16px; line-height: 1.6; }
+  .markdown-body > h1:first-child { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #6b6b6b; border: 0; margin: 0 0 28px; padding: 0; }
+  .markdown-body > h1:first-child a { color: inherit; text-decoration: none; pointer-events: none; }
+  .markdown-body h1#governing-the-unimaginable-catastrophic-food-system-risk-in-southeast-asia { font-size: 28px; font-weight: 600; line-height: 1.3; border-bottom: 1px solid #d9d6d0; padding-bottom: 16px; margin-bottom: 12px; font-family: inherit; }
+  .markdown-body ol { padding-left: 2.2em; margin-top: 28px; }
+  .markdown-body ol li { margin-bottom: 0.9em; padding-left: 0.3em; }
+  .markdown-body ol li::marker { color: #6b6b6b; font-variant-numeric: tabular-nums; }
+  .markdown-body a { color: #1f4e79; overflow-wrap: anywhere; }
+  .markdown-body em { font-style: italic; }
+  .footer, footer { display: none; }
+</style>
