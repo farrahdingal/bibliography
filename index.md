@@ -7,7 +7,7 @@ title: "Governing the Unimaginable: Bibliography"
 
 *A Research Proposal by Farrah Jasmine Dingal*
 
-The following is the bibliography for this proposal. Numbers match the in-text citations.
+The following is the bibliography for my research proposal, *Governing the Unimaginable*. The project examines how actors in ASEAN's disaster management architecture imagine catastrophic food system risk, and whether the limits of that imagination also limit what they can govern. Numbers match the in-text citations.
 
 1. Pescaroli G et al. Definitions and Taxonomy for High Impact Low Probability (HILP) and Outlier Events. *International Journal of Disaster Risk Reduction*. 2025;127:105504. <https://doi.org/10.1016/j.ijdrr.2025.105504>
 2. Posner RA. *Catastrophe: Risk and Response*. Oxford University Press; 2004. <https://doi.org/10.1093/oso/9780195178135.002.0001>
